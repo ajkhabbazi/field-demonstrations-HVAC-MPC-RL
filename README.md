@@ -15,7 +15,7 @@ Arash J. Khabbazi · Elias N. Pergantis · Levi D. Reyes Premer · Panagiotis Pa
 
 ---
 
-> **TL;DR** Despite thousands of simulation studies, field demonstrations of model predictive control (MPC) and reinforcement learning (RL) account for fewer than 4% of HVAC control publications — and 71% of those use experiment protocols that may overestimate savings. This repo provides the dataset and experiment checklist from the most comprehensive review to date of 104 peer-reviewed field studies.
+> **TL;DR** Despite thousands of simulation studies, field demonstrations of model predictive control (MPC) and reinforcement learning (RL) account for fewer than 4% of heating, ventilation, and air conditioning (HVAC) control publications — and 71% of those use experiment protocols that may overestimate savings. This repo provides the dataset and experiment checklist from the most comprehensive review to date of 104 peer-reviewed field studies.
 
 ---
 
@@ -39,7 +39,7 @@ Beyond cataloguing existing work, the review critically evaluates the experiment
 
 - **Deployment costs are nearly invisible.** Only 13 of 104 papers reported any information on deployment, operation, or maintenance costs — the most critical gap for building the economic case for advanced HVAC control.
 
-- **Emerging opportunities are underexplored.** Grid services, peak shaving, and multi-resource coordination (EVs, water heaters, batteries) appear in fewer than 10% of field studies, despite being among the most commercially relevant near-term applications.
+- **Emerging opportunities are underexplored.** Grid services, peak shaving, and multi-resource coordination — electric vehicles (EVs), water heaters, and batteries — appear in fewer than 10% of field studies, despite being among the most commercially relevant near-term applications.
 
 ---
 
